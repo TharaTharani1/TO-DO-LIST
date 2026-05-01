@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+
+<title>Pricing Table</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .pricing-table {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        max-width: 1000px;
+        justify-content: center;
+    }
+
+    .card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        width: 280px;
+        text-align: center;
+        overflow: hidden;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+    }
+
+    .header {
+        background: #4a90e2;
+        color: white;
+        padding: 20px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .price {
+        font-size: 36px;
+        margin: 20px 0;
+        color: #333;
+    }
+
+    .price span {
+        font-size: 14px;
+        color: gray;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    ul li {
+        padding: 12px;
+        border-top: 1px solid #eee;
+    }
+
+    .btn {
+        display: inline-block;
+        margin: 20px 0;
+        padding: 10px 20px;
+        background: #4a90e2;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #2f6fc0;
+    }
+
+    /* Highlight middle plan */
+    .popular {
+        border: 2px solid #4a90e2;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="pricing-table">
+
+    <div class="card">
+        <div class="header">Basic</div>
+        <div class="price">500rs <span>/month</span></div>
+        <ul>
+            <li>1 book</li>
+            <li>100 avilable</li>
+            <li>eye Support</li>
+        </ul>
+        <a href="#" class="btn">Choose</a>
+    </div>
+
+    <div class="card popular">
+        <div class="header">Standard</div>
+        <div class="price">2000rs<span>/month</span></div>
+        <ul>
+            <li>5 books</li>
+            <li>500 avilable</li>
+            <li>color print</li>
+        </ul>
+        <a href="#" class="btn">Choose</a>
+    </div>
+
+    <div class="card">
+        <div class="header">Premium</div>
+        <div class="price">3000rs <span>/month</span></div>
+        <ul>
+            <li>Unlimited books</li>
+            <li>20000 avilable</li>
+            <li>best for esssure time/li>
+        </ul>
+        <a href="#" class="btn">Choose</a>
+    </div>
+
+</div>
+
+</body>
+</html>
